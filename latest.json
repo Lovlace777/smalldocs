@@ -1,6 +1,6 @@
 {
-  "commit": "50254ae5764557f4b5f8e0a3973109d4f23bc965",
-  "builtAt": "2026-06-15T09:41:02Z",
+  "commit": "6360f70e8dbb839ef193d1781c194b0d01693a8d",
+  "builtAt": "2026-06-15T12:01:15Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -285,13 +285,13 @@
     },
     {
       "path": "/sdocs-present.js",
-      "sha256": "91ae808ee57d301ee6fe26593a0b73aea8a4f3b26ff5eade09c4b08b0d5aa88e",
-      "bytes": 23937
+      "sha256": "34c895b650de38c2f6456912df00ad0f74caa7df796e7562fee20c3fb7aa2cbf",
+      "bytes": 26839
     },
     {
       "path": "/sdocs-shape-render.js",
-      "sha256": "518d22e7649111c78e508ddfa9779fdcceb9f9d02d370610a3bfac7e2aa9664a",
-      "bytes": 95090
+      "sha256": "d13171d9e103fc34e46bab6993a4b79d26d802bce442fc1d4327788709971e95",
+      "bytes": 100983
     },
     {
       "path": "/sdocs-shapes.js",
@@ -320,8 +320,8 @@
     },
     {
       "path": "/sdocs-slides.js",
-      "sha256": "41055e1fc892740d27db8eab61e983970ad7aeae69067d34db6b987e006c5b54",
-      "bytes": 15482
+      "sha256": "209049ab92416e1e0b3c0b3be760422a33ec1c5c15b189361db3fe8048559583",
+      "bytes": 15505
     },
     {
       "path": "/sdocs-slugify.js",
