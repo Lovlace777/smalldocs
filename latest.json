@@ -1,6 +1,6 @@
 {
-  "commit": "6c518d792673f2159d7036b1a7ae01f5fbbe5887",
-  "builtAt": "2026-06-14T21:33:10Z",
+  "commit": "50254ae5764557f4b5f8e0a3973109d4f23bc965",
+  "builtAt": "2026-06-15T09:41:02Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -280,8 +280,8 @@
     },
     {
       "path": "/sdocs-mermaid.js",
-      "sha256": "a00dcac105e07ce1e3d23010b8b9981d92c17aa09e9267a36277dfb196497c70",
-      "bytes": 32242
+      "sha256": "0374fffacba8d27127729eafab8943a2ceb2811ff418fd4be2e76cc2000d9e6a",
+      "bytes": 37135
     },
     {
       "path": "/sdocs-present.js",
