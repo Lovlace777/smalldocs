@@ -1,11 +1,11 @@
 {
-  "commit": "a7159593c3a90b6c48999d794ef6c53596d0045f",
-  "builtAt": "2026-06-17T11:47:13Z",
+  "commit": "71e40cf5ea6ba3d3f1a997e53e68b8fd0221a64d",
+  "builtAt": "2026-06-17T11:47:44Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
       "path": "/agent-changes.md",
-      "sha256": "f8e70606f436d5c23496aee6301f02cabe2e741dd54f1c3c75e380a8b4dc65fa",
+      "sha256": "1ec97dbd356cca7320f6b9f2944070dee9fb91e5d26d4be6a80368b9895fd2e9",
       "bytes": 37322
     },
     {
