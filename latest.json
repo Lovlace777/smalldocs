@@ -1,6 +1,6 @@
 {
-  "commit": "2981e94e22b1c433f9bbec3f7fdff74ce3fc43ef",
-  "builtAt": "2026-06-16T13:32:09Z",
+  "commit": "262402a67a99fd6b7466180f9efd0bcbc69387e3",
+  "builtAt": "2026-06-17T09:50:57Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -69,6 +69,11 @@
       "bytes": 40634
     },
     {
+      "path": "/css/slide-comments.css",
+      "sha256": "1d862f78c4c6b3a84b3079d62d51d5c48da328cadb6e74cabea6a88fd3f7bb2b",
+      "bytes": 7661
+    },
+    {
       "path": "/css/tokens.css",
       "sha256": "7da30d5b9fb5302a9e84f54af445abd6ed00593b06249ff5b42bd67de036ad24",
       "bytes": 4106
@@ -120,8 +125,8 @@
     },
     {
       "path": "/index.html",
-      "sha256": "171e2a0fd66e9308bb520af216bf87bdadca7e82271b4cdf77f61567550a41ed",
-      "bytes": 56215
+      "sha256": "850c5294cd637f747b49bd8575f9491fe5cb55cdce82bf7475d6795eb940e733",
+      "bytes": 56333
     },
     {
       "path": "/legal.md",
@@ -220,13 +225,13 @@
     },
     {
       "path": "/sdocs-comments-ui.js",
-      "sha256": "7ee4f63f298503dc02f03fb801a040440ef4557883f9db8d879abb6cbbd04586",
-      "bytes": 56797
+      "sha256": "088d1ed3a58298e2fc5980bf0628d8615e63d666ab79b01c11fc9aea0de57293",
+      "bytes": 59164
     },
     {
       "path": "/sdocs-comments.js",
-      "sha256": "10ca56c9efa9686dff33428cde9950fb6ce7bb3e74dc8f63e8bfd2e30dcdac59",
-      "bytes": 20665
+      "sha256": "5d3ddc74e83f25c6f9939fc7b83dbce22fcbc7bb3e51a723a759af48b15c9f7a",
+      "bytes": 25923
     },
     {
       "path": "/sdocs-connect.js",
@@ -285,8 +290,8 @@
     },
     {
       "path": "/sdocs-present.js",
-      "sha256": "34c895b650de38c2f6456912df00ad0f74caa7df796e7562fee20c3fb7aa2cbf",
-      "bytes": 26839
+      "sha256": "6232d6c6646347db206acfabc3bc72ea3d5f7cd132b9257f2282f87b17154108",
+      "bytes": 28926
     },
     {
       "path": "/sdocs-shape-render.js",
@@ -297,6 +302,11 @@
       "path": "/sdocs-shapes.js",
       "sha256": "800db9d13a353d1559b50da7816fd5d75249e72b3bb0060dce610d443094f85c",
       "bytes": 37976
+    },
+    {
+      "path": "/sdocs-slide-comments.js",
+      "sha256": "b8159bd0d74d2556a707ba194cadae729a0a53839a90d7f44fb4cce09207a660",
+      "bytes": 30749
     },
     {
       "path": "/sdocs-slide-pdf.js",
