@@ -1,12 +1,12 @@
 {
-  "commit": "08f7f2e9e6a459e97bf2981714f07bea387979cc",
-  "builtAt": "2026-06-17T10:38:54Z",
+  "commit": "a7159593c3a90b6c48999d794ef6c53596d0045f",
+  "builtAt": "2026-06-17T11:47:13Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
       "path": "/agent-changes.md",
-      "sha256": "16f2797acc7e09d5365c868d3ba2349031ae7aefb173e8b45003947de838b346",
-      "bytes": 31716
+      "sha256": "f8e70606f436d5c23496aee6301f02cabe2e741dd54f1c3c75e380a8b4dc65fa",
+      "bytes": 37322
     },
     {
       "path": "/blogs/journey-to-pdf-generation.md",
@@ -165,8 +165,8 @@
     },
     {
       "path": "/sdoc.md",
-      "sha256": "47c30faf07365a8f5c942ffe3a140738b73a325c0a89139adb45002a1b904e27",
-      "bytes": 106562
+      "sha256": "7901b86dd4db5173ecdef8eb2afc66e41b439d85d280c8cc679924e7d0c1913c",
+      "bytes": 108922
     },
     {
       "path": "/sdocs-app.js",
@@ -387,6 +387,11 @@
       "path": "/trust.html",
       "sha256": "b0a7b87e698491aab87e3c42ff8fd95ad6a0e4b032b5c569a92b0c4e8cdc61d8",
       "bytes": 28098
+    },
+    {
+      "path": "/upgrade.md",
+      "sha256": "a5e0ae2777236b3087cbcd6a20555d0f035da1b0cb53044f9e2daf42e238892f",
+      "bytes": 2893
     },
     {
       "path": "/vendor/marked.min.js",
