@@ -1,6 +1,6 @@
 {
-  "commit": "71e40cf5ea6ba3d3f1a997e53e68b8fd0221a64d",
-  "builtAt": "2026-06-17T11:47:44Z",
+  "commit": "125b3b036cbd50d0ef9ee9dc6df92e2108a1f70e",
+  "builtAt": "2026-06-17T11:56:04Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -17,6 +17,11 @@
       "path": "/blogs/new-home.md",
       "sha256": "76aab7dba2b4f622c82fa6ac15e0041ed1d8ece162436df32535bd649d3e80ee",
       "bytes": 7960
+    },
+    {
+      "path": "/blogs/what-is-a-smalldoc.md",
+      "sha256": "c788cc9113ab85d9059aabc833fad2587a974ed598fbc6a0e96479532f4c8c57",
+      "bytes": 13005
     },
     {
       "path": "/brotli_wasm_bg.wasm",
@@ -100,8 +105,8 @@
     },
     {
       "path": "/homepage.html",
-      "sha256": "89b30909abf7a0469c452c636ae2dcc5fe3bfa0b45b1c068a66ac63a8f979b3a",
-      "bytes": 39754
+      "sha256": "c1c27bc48eaeedce78d76af3ba00ab7b7e19d7f9ed1d3a9e25f37d8282da25fc",
+      "bytes": 41428
     },
     {
       "path": "/images/example_sdoc_pdf.webp",
