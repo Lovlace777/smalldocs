@@ -1,6 +1,6 @@
 {
-  "commit": "2aa07779d331497262b65b3df51ee9b74ea1d89f",
-  "builtAt": "2026-06-18T10:54:20Z",
+  "commit": "e3e09ca8f69fe825e26f4941e5ddf39f6521fffe",
+  "builtAt": "2026-06-18T10:58:09Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "/index.html",
-      "sha256": "850c5294cd637f747b49bd8575f9491fe5cb55cdce82bf7475d6795eb940e733",
-      "bytes": 56333
+      "sha256": "3894084431caf790df76edb71bf40f3b8ea757efc527133b6500c7e56a307933",
+      "bytes": 56384
     },
     {
       "path": "/legal.md",
@@ -285,8 +285,8 @@
     },
     {
       "path": "/sdocs-mermaid-focus.js",
-      "sha256": "8bbe0359f70f9e2017dd75145f0d536fb4a92504f5893a8717dbd61cc60f0ccd",
-      "bytes": 31375
+      "sha256": "4bf8ebca21a52d1a5ce4bbe963ba6d1410c83a5cccc44ff3cad1a1290abf1b0d",
+      "bytes": 36093
     },
     {
       "path": "/sdocs-mermaid.js",
@@ -377,6 +377,11 @@
       "path": "/sdocs-yaml.js",
       "sha256": "69676afa9a3f7712d944dcbf4f6c243583003d6b7ecc4c3d67780d13d40f9788",
       "bytes": 7553
+    },
+    {
+      "path": "/sdocs-zoom-math.js",
+      "sha256": "7672626d7ea6342aca76508833811f3c6e7d36037bb0ca8dd066249aca5f75a3",
+      "bytes": 2850
     },
     {
       "path": "/shapes.html",
