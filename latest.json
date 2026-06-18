@@ -1,6 +1,6 @@
 {
-  "commit": "3b39f08f394a7f99461d71639e577deacef94666",
-  "builtAt": "2026-06-18T10:11:44Z",
+  "commit": "3446cf0543f78f845efb0f3acd228840d9423619",
+  "builtAt": "2026-06-18T10:22:01Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -50,8 +50,8 @@
     },
     {
       "path": "/css/comments.css",
-      "sha256": "bf8c80fb8818acf5c02475f9f1519c2c842d86d9e8424f6ec45afbc71c872134",
-      "bytes": 26093
+      "sha256": "9d021a2716e3e9234eb5994d8450cd5744395d200b480360e9c48ba82130a28a",
+      "bytes": 26838
     },
     {
       "path": "/css/layout.css",
