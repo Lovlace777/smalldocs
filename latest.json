@@ -1,6 +1,6 @@
 {
-  "commit": "e972dfd1ed533339ad4eff1fe49d7703408820c9",
-  "builtAt": "2026-06-18T18:01:43Z",
+  "commit": "ff1bde91a69826e07d77e7fd0bd424a1f2a8f140",
+  "builtAt": "2026-06-18T19:00:00Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -190,8 +190,8 @@
     },
     {
       "path": "/sdocs-cells-focus.js",
-      "sha256": "6ccc5a644e3f88d8a3ae05414335031149345670e00d20a1488603861ff3fa8d",
-      "bytes": 23689
+      "sha256": "cc1edccb8247e317d31083f226286486be5cc6785ed6e626ddf911c2e0163977",
+      "bytes": 26060
     },
     {
       "path": "/sdocs-cells-formula.js",
@@ -205,13 +205,13 @@
     },
     {
       "path": "/sdocs-cells-ui.js",
-      "sha256": "0616a8fc8001d72f9435736c0dced97a0a7f2bdc71e433689cc61c8bb909b101",
-      "bytes": 51433
+      "sha256": "a2a87cd2845366eb2fc2af00c7e6f09452a194d47cd783f8b9c6ab035944a9e1",
+      "bytes": 53248
     },
     {
       "path": "/sdocs-cells-xlsx.js",
-      "sha256": "5f212a93a1cf3bd4ae943c1705b85735eeb634c03039a8f4a40d6e17264f63bf",
-      "bytes": 15865
+      "sha256": "fa7c9695b56fcd190ce3b40efc3686d1e399738f37c04bfae7f6cd50c2965786",
+      "bytes": 25773
     },
     {
       "path": "/sdocs-cells.js",
