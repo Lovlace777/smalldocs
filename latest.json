@@ -1,6 +1,6 @@
 {
-  "commit": "b33d4b1e81b96b9d9541690cb760f1663dfec92b",
-  "builtAt": "2026-06-18T13:14:47Z",
+  "commit": "624bfec4e29a928aada8c82aecd1bbabba4fd840",
+  "builtAt": "2026-06-18T15:59:03Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "/index.html",
-      "sha256": "c0b14f49afeecf2dd41e0945f5baeddae4b7f4818c8bb7183dc73b2f767be118",
-      "bytes": 56440
+      "sha256": "a8d54d140415a51873576e6edd11adc5e02fdc3e7195951747cc605944d894c7",
+      "bytes": 56877
     },
     {
       "path": "/legal.md",
@@ -374,6 +374,11 @@
       "bytes": 4371
     },
     {
+      "path": "/sdocs-update.js",
+      "sha256": "0d67a02282e9b5900f332b2dedd0845350d299c0dd6ff46e84209545c3cf620e",
+      "bytes": 10886
+    },
+    {
       "path": "/sdocs-write.js",
       "sha256": "8cce0b1b2c8c72f0f8b6c349e663bbd121d418d4800960af8106442aee65ba83",
       "bytes": 25882
@@ -395,8 +400,8 @@
     },
     {
       "path": "/sw.js",
-      "sha256": "0896946e5ffdcfe215f07b28fa138ccf8701439b1ea6fa8ead3a5f8f8c499b01",
-      "bytes": 5786
+      "sha256": "ab90a183ec0ac58da0da4f8619a736fd36ebad04097ca5329e36e7d56656909f",
+      "bytes": 6176
     },
     {
       "path": "/trust.html",
