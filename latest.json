@@ -1,6 +1,6 @@
 {
-  "commit": "e3e09ca8f69fe825e26f4941e5ddf39f6521fffe",
-  "builtAt": "2026-06-18T10:58:09Z",
+  "commit": "dcb1f88f20cd7a289526a75295262e350a4fcbc6",
+  "builtAt": "2026-06-18T10:58:24Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -295,8 +295,8 @@
     },
     {
       "path": "/sdocs-present.js",
-      "sha256": "7129d75f8de39d27f3770804561b38d394409f1e2a93b64e2c7467d50a9958d9",
-      "bytes": 30063
+      "sha256": "88c9c2819352b5249d578c9a78d410336af8f769106b3bb7f5786fe4f3f743ab",
+      "bytes": 31298
     },
     {
       "path": "/sdocs-shape-render.js",
