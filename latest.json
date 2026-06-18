@@ -1,6 +1,6 @@
 {
-  "commit": "dcb1f88f20cd7a289526a75295262e350a4fcbc6",
-  "builtAt": "2026-06-18T10:58:24Z",
+  "commit": "b686261048797525f41588f7b2e44db85eaafc35",
+  "builtAt": "2026-06-18T12:44:51Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "/index.html",
-      "sha256": "3894084431caf790df76edb71bf40f3b8ea757efc527133b6500c7e56a307933",
-      "bytes": 56384
+      "sha256": "c0b14f49afeecf2dd41e0945f5baeddae4b7f4818c8bb7183dc73b2f767be118",
+      "bytes": 56440
     },
     {
       "path": "/legal.md",
@@ -294,9 +294,14 @@
       "bytes": 37135
     },
     {
+      "path": "/sdocs-present-mobile.js",
+      "sha256": "b1ba9cc80a33d0f03681545be8b430a319b2d5b84e3757d3bf66001fa05f0161",
+      "bytes": 23419
+    },
+    {
       "path": "/sdocs-present.js",
-      "sha256": "88c9c2819352b5249d578c9a78d410336af8f769106b3bb7f5786fe4f3f743ab",
-      "bytes": 31298
+      "sha256": "375fb397e1c231735b290e4a567157171fd22144e772ac530cdb8fec09669039",
+      "bytes": 31897
     },
     {
       "path": "/sdocs-shape-render.js",
@@ -380,8 +385,8 @@
     },
     {
       "path": "/sdocs-zoom-math.js",
-      "sha256": "7672626d7ea6342aca76508833811f3c6e7d36037bb0ca8dd066249aca5f75a3",
-      "bytes": 2850
+      "sha256": "1999018bde61702451332b24d91fdd465921fcaf639b0848eaff6dbc6eb3c40d",
+      "bytes": 4076
     },
     {
       "path": "/shapes.html",
