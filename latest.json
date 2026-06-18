@@ -1,6 +1,6 @@
 {
-  "commit": "125b3b036cbd50d0ef9ee9dc6df92e2108a1f70e",
-  "builtAt": "2026-06-17T11:56:04Z",
+  "commit": "3b39f08f394a7f99461d71639e577deacef94666",
+  "builtAt": "2026-06-18T10:11:44Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -175,8 +175,8 @@
     },
     {
       "path": "/sdocs-app.js",
-      "sha256": "b4f53973ef88841829e696ac2a3a74aafdd12e3cc6111b870f556d70d76e2b8b",
-      "bytes": 82389
+      "sha256": "0c67bd41257a1392c87b1e45c5776ac7da62da295cb716db6e05c1fab75fc0b9",
+      "bytes": 83298
     },
     {
       "path": "/sdocs-bridge.js",
