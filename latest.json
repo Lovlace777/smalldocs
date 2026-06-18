@@ -1,6 +1,6 @@
 {
-  "commit": "c31e979d0e58a4129320dd21770a18bb9e9da5a6",
-  "builtAt": "2026-06-18T12:55:50Z",
+  "commit": "b33d4b1e81b96b9d9541690cb760f1663dfec92b",
+  "builtAt": "2026-06-18T13:14:47Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -70,8 +70,8 @@
     },
     {
       "path": "/css/rendered.css",
-      "sha256": "14cde18a16da059671f5b2ec704d4343d4145802511b1736f43ff2695f351997",
-      "bytes": 40634
+      "sha256": "471be8efba81d29cb42001db532ba2fe635263af7f6d9598b7a40b9e2837eb1f",
+      "bytes": 41237
     },
     {
       "path": "/css/slide-comments.css",
@@ -175,8 +175,8 @@
     },
     {
       "path": "/sdocs-app.js",
-      "sha256": "0c67bd41257a1392c87b1e45c5776ac7da62da295cb716db6e05c1fab75fc0b9",
-      "bytes": 83298
+      "sha256": "16d6c4f007062c6661d0c7e8c2161ecc10cdb67cae340f4e437eace19d1aba81",
+      "bytes": 84115
     },
     {
       "path": "/sdocs-bridge.js",
@@ -250,8 +250,8 @@
     },
     {
       "path": "/sdocs-export.js",
-      "sha256": "7d83e401ef49813ce271864ccab1be11d60f49c27124f58219f6ccdb0aeabeb1",
-      "bytes": 70000
+      "sha256": "20a18b502c439bdf33245903eca7e590e47b510fd1221ffa0ec9b84612694126",
+      "bytes": 70082
     },
     {
       "path": "/sdocs-form-block.js",
