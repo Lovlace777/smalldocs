@@ -1,6 +1,6 @@
 {
-  "commit": "ff1bde91a69826e07d77e7fd0bd424a1f2a8f140",
-  "builtAt": "2026-06-18T19:00:00Z",
+  "commit": "cafa4c392b2276ac3980a91dd164c690fb01b30b",
+  "builtAt": "2026-06-19T10:31:16Z",
   "repo": "https://github.com/espressoplease/smalldocs",
   "files": [
     {
@@ -220,8 +220,8 @@
     },
     {
       "path": "/sdocs-charts.js",
-      "sha256": "b262acf85f37d9ce50b5115d9d6fa14441074103d1f3f831f2cd7ab6671aae3d",
-      "bytes": 38816
+      "sha256": "8b548754e5e3822af350fb1982c6a8b4b80ede6486fe034e145578db9a08553f",
+      "bytes": 40383
     },
     {
       "path": "/sdocs-chrome.js",
